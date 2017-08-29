@@ -14,9 +14,11 @@ MapMint is a Geographic Information System (GIS) software running on a web serve
 
 ### MapMint before GSoC 2017:
 Present status MapMint is able to handle gdal formats and publish GIS data by using OGC Web Services: WMS, WFS and WMTS. But it is not able to handle SOS data. Additionally, istSOS is an OGC Sensor Observation Service server implementation written in Python. It allows for managing and dispatch observations ffor monitoring sensors. In the present situation, MapMint is having interface in the Distiller for adding Databases such as MySQL and PostreSQL, Directories and OGC web services such as WMS and WFS. 
+* [Screenshot](https://raw.githubusercontent.com/wiki/niroshansb/mapmint/img/distiller.png) - Shows before the project 
 
 ### Added changes through this project:
 Through this project additional data store has been added to Distiller module and it enables easy inputs from istSOS server. MapMint have the ability to visualize sensor data near real time and execute time series visualisation, and interpolation. Further the data can be published as OGC Web Services: WMS, WFS et WMTS. It enables the capabilities to get info about the sensors and filter the results for sensors by using other GIS software packages.
+* [Screenshot](https://raw.githubusercontent.com/wiki/niroshansb/mapmint/img/distiller_sos.png) - Shows after the project
 
 ### Work still to be done
 
