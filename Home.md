@@ -21,6 +21,6 @@ Through this project additional data store has been added to Distiller module an
 * [Screenshot](https://raw.githubusercontent.com/wiki/niroshansb/mapmint/img/distiller_sos.png) - Shows after the project
 
 ### Work still to be done
-
+In this project only the Temperature and Humidity data has been used with istSOS. Further, the several type of data need to be used and  integrated with several processing tools.
 
 #### OSGEO [Wiki](https://wiki.osgeo.org/wiki/Integrating_istSOS_as_a_data_store_in_MapMint)
