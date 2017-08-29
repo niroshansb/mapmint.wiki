@@ -20,4 +20,4 @@ MapMint will have the ability to visualize sensor data near real time and execut
 ### Work still to be done
 
 
-#### OSGEO Wiki[Wiki](https://wiki.osgeo.org/wiki/Integrating_istSOS_as_a_data_store_in_MapMint)
+#### OSGEO [Wiki](https://wiki.osgeo.org/wiki/Integrating_istSOS_as_a_data_store_in_MapMint)
