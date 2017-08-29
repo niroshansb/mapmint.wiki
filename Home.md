@@ -1,4 +1,4 @@
-#Integrating istSOS as a data store in MapMint
+# Integrating istSOS as a data store in MapMint
 
 ## Google Summer of Code 2017
 
