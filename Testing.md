@@ -15,7 +15,7 @@ All the installation and trouble shooting has been explained in the following UR
 * Publishing and sharing your map sets with MapMint -
  [Example](https://github.com/niroshansb/gsoc2017/tree/master/mapmint_test )
 
-#istSOS 
+# istSOS 
 
 istSOS has been installed in the server by following the [tutorial](http://istsos.org/en/latest/doc/installation.html). After the installation you can try to load the istSOS by using your browser. Then Arduino Uno has been used with DHT11 sensor.
 
