@@ -25,4 +25,5 @@ In this project only the Temperature and Humidity data has been used with istSOS
 
 #### OSGEO [Wiki](https://wiki.osgeo.org/wiki/Integrating_istSOS_as_a_data_store_in_MapMint)
 [Installation and explanation](https://github.com/niroshansb/mapmint/wiki/Testing) 
+
 [Commits](https://github.com/niroshansb/mapmint/commits/gsoc2017)
